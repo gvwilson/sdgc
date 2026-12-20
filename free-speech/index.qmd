@@ -1,0 +1,323 @@
+---
+subtitle: Where is the line between speech and harm, and who holds the pen?
+---
+# Free Speech and Content Moderation
+
+::: {.syllabus}
+
+-   Explain Mill's harm principle and why applying it to speech is hard.
+-   Compare the American and European approaches to hate speech, and the
+    history behind each.
+-   Describe how platform moderation has become private governance without a
+    public framework.
+
+:::
+
+In January 2015, two gunmen walked into the Paris offices of *Charlie Hebdo*
+and killed twelve people, including the editor and several of the cartoonists.
+The magazine had published satirical drawings of the Prophet Muhammad,
+some of which depicted him as a terrorist.
+Within days, millions of people were carrying signs reading *Je suis Charlie* in solidarity.
+Within weeks, a counter-movement pointed out that *Charlie Hebdo* had also run cartoons
+that many people considered straightforwardly racist,
+and that "I am Charlie" was a strange thing to say
+if you belonged to one of the communities the magazine had mocked.
+Both sides had principled positions that were incompatible in practice.
+Welcome to every free speech debate ever.
+
+Every democratic society claims to protect free speech,
+and every democratic society also restricts some speech.
+The question is never whether to draw a line but where to draw it and who holds the pen.
+The United States, with its First Amendment tradition,
+protects speech that is illegal in most other democracies.
+Germany criminalizes Holocaust denial;
+France criminalizes certain forms of public racism;
+Singapore's Protection from Online Falsehoods and Manipulation Act
+lets the government compel corrections and takedowns of statements it deems false.
+These are not differences of degree but of principle,
+and the history behind them is worth understanding on its own terms
+before we apply it to questions about content moderation on social media platforms.
+
+## The Harm Principle and Its Limits
+
+The philosopher John Stuart Mill defined a harm principle,
+saying that the only legitimate ground for restricting individual liberty
+is preventing harm to others.
+This sounds simple until you try to apply it.
+Physical assault is harm.
+But is it harm to live in a neighborhood
+where public speech constantly signals that you are unwelcome?
+Is it harm to watch your community depicted as subhuman by mass media?
+The harm from speech is often diffuse, cumulative,
+and distributed unequally across social groups.
+Mill's principle does not tell us how to weigh these harms against each other
+or against the interests of speakers.
+
+History offers some uncomfortable answers to the question of whether speech causes harm.
+The blood libel circulated in Europe from the twelfth century onward.
+It led to pogroms, massacres, and expulsions for hundreds of years.
+No single pamphlet or sermon caused any particular death,
+but the accumulated weight of the accusation,
+repeated across generations,
+created conditions in which organized violence against Jewish communities was routine.
+
+Similarly, in Rwanda in 1994,
+Radio Milles Collines broadcast a sustained campaign
+referring to the Tutsi minority as *inyenzi*—cockroaches—and
+read out the names and addresses of individuals on air.
+The station was not reporting violence: it was organizing it.
+Approximately 800,000 people were killed in 100 days,
+and several of the station's organizers were later convicted of incitement to genocide
+by the International Criminal Tribunal for Rwanda.
+Roméo Dallaire, the Canadian general commanding the UN peacekeeping force in Rwanda at the time,
+argued afterward that jamming the radio station's broadcasts could have saved tens of thousands of lives,
+and that the international community's refusal to act was itself a moral choice.
+
+Nazi propaganda did the same thing a generation earlier,
+drawing explicitly on blood libel imagery to depict Jews as predatory and subhuman,
+and Julius Streicher was convicted at Nuremberg on incitement charges
+despite having ordered no killings himself.
+These cases established a principle that the postwar European constitutional designers took seriously:
+speech that systematically dehumanizes a group can constitute a crime against humanity
+without a direct causal link to any specific act of violence.
+
+The postwar European approach to hate speech restrictions emerged from a specific historical trauma.
+Germany, Austria, and other countries that passed hate speech laws after 1945
+did so because they had seen how free speech could be abused to destroy liberal democracy from within.
+The restrictions these countries placed on it were not concessions to illiberalism.
+They were necessary to make democracy possible.
+
+The philosopher Karl Popper argued in *The Open Society and Its Enemies*
+that unlimited tolerance must eventually lead to the disappearance of tolerance.
+If a tolerant society extends tolerance even to those who are intolerant,
+and is not prepared to defend itself against them,
+the tolerant will be destroyed along with their values.
+Popper was careful to add that suppression should be a last resort:
+as long as intolerant movements can be countered by rational argument,
+suppressing them is unwise.
+But he insisted that tolerant societies must reserve the right to suppress movements
+that refuse rational engagement and resort instead to violence or the prohibition of debate.
+This argument, now called the "paradox of tolerance", is not a license for censorship.
+It is a claim that a functioning liberal democracy is not logically required
+to protect speech aimed at destroying liberal democracy.
+
+## Two Traditions
+
+The United States arrived at a different conclusion from a different history.
+The near-absolute speech protections that the Supreme Court developed across the twentieth century
+emerged from a country where the federal government had a long habit
+of using speech restrictions against political opponents.
+The Espionage Act of 1917 sent Eugene Debs to prison for giving a speech in Ohio opposing the draft.
+The Sedition Act of 1918 made it a crime to say anything "disloyal" about the military.
+Federal law was used consistently to prosecute socialists, anarchists, and labor organizers,
+but not the people who threatened them.
+Out of that history came a very strong judicial presumption
+against letting governments decide which speech was too dangerous to permit.
+The Supreme Court eventually settled on a test in *Brandenburg v. Ohio* (1969):
+speech is only unprotected when it is directed to producing imminent lawless action
+and is likely to produce it.
+Holocaust denial does not meet that test;
+neither do Klan marches through predominantly Jewish neighborhoods.
+
+What is also relevant is that the country with the most speech-protective legal tradition
+has had the longest and most violent history of racially motivated political terrorism
+in any established democracy.
+The First Amendment did not prevent that violence.
+It mostly provided legal protection for those who organized it.
+
+The history of how hate speech laws get applied in practice is instructive but not reassuring.
+Legal tools designed to protect vulnerable communities
+have a consistent track record of being aimed at those same communities.
+The sedition laws used to jail Debs were also used to deport immigrant organizers
+and break up labor movements.
+When southern states invoked breach-of-peace laws against civil rights demonstrators in the 1960s,
+they were using speech restrictions to protect the social order the demonstrators were trying to change.
+India's Section 124A, a colonial-era sedition law passed under British rule in 1870,
+was used against Gandhi and Nehru before independence
+and has been used against journalists, farmers' protest leaders, and climate activists since.
+In Turkey, the novelist Orhan Pamuk was prosecuted in 2005
+under a law prohibiting "insulting Turkishness"
+after telling a Swiss newspaper that thirty thousand Kurds and a million Armenians
+had been killed in Turkey in the twentieth century.
+He was not convicted, but the prosecution made the point it was intended to make.
+
+The Danish cartoon controversy of 2005 put these incompatible frameworks on public display.
+*Jyllands-Posten*, a Danish newspaper,
+published cartoons depicting the Prophet Muhammad,
+some in ways that explicitly linked Islam to terrorism.
+The editors defended the decision as applying to Islam
+the same critical scrutiny that secular European culture had for decades applied to Christianity;
+Muslim communities in Denmark and across the world viewed the publication as a targeted attack.
+Governments responded differently:
+some European politicians treated republication of the cartoons as an act of courage,
+while others condemned it as gratuitous provocation.
+The controversy could not be resolved
+because the parties disagreed about where editorial freedom ends and community harm begins,
+and did not share a framework that could adjudicate between those positions.
+
+Anti-hate-speech law has provided real protection to LGBTQ+ communities.
+In 2013, the Supreme Court of Canada upheld a Saskatchewan Human Rights Tribunal ruling
+against William Whatcott,
+who had distributed flyers in residential neighborhoods
+with titles like "Keep Homosexuality out of Saskatoon's Public Schools,"
+depicting gay men as predators and diseased.
+The court found that two of the four flyers constituted hate speech
+under the province's human rights code and ordered Whatcott to pay damages.
+The decision was not without critics:
+some argued the flyers, though vile, should be protected as religious expression.
+But it established that speech targeting LGBTQ+ people on the basis of their identity
+falls within the scope of hate speech provisions,
+and that communities targeted by such material have legal recourse.
+
+## Content Moderation as Private Governance
+
+Content moderation by large platforms has added a new layer of private governance to this debate
+for which we have no good framework.
+The two most important case studies point in opposite directions.
+In Myanmar between 2017 and 2018,
+Facebook effectively *was* the internet for most of the country.
+Military-linked accounts used the platform to spread content
+depicting the Rohingya Muslim minority as terrorists and vermin,
+coordinating a campaign of ethnic cleansing
+that the United Nations later called a textbook example of genocide.
+Facebook's content moderation, built around English-language content, failed almost completely.
+The company had fewer than five Burmese-speaking content reviewers for a country of fifty million people.
+It was not that the platform had a principled position on Rohingya content and chose not to act.
+It simply wasn't paying attention.
+
+When Twitter banned Donald Trump after January 6, 2021,
+the decision was made by a small group of executives applying a private company's content policy.
+No court reviewed it, no legislature authorized it, and no democratic process governed it.
+Defenders called it a straightforward application of the platform's own rules,
+critics on the right called it censorship by a liberal monopoly,
+and critics on the left pointed out that the platform had left the same account up for years
+while it spread disinformation and incited harassment.
+Everyone had a point.
+
+When a company makes binding decisions about speech for billions of people
+across hundreds of political jurisdictions,
+applying its own policies without democratic accountability,
+no existing framework clearly applies.
+First Amendment analysis treats the platform as a private actor free to make its own editorial decisions,
+which is legally accurate and practically inadequate.
+European regulatory frameworks treat platforms as infrastructure subject to public obligations,
+which captures something real but was not designed for entities of this scale.
+The question of what obligations such platforms actually have,
+to whom they owe them, and who can enforce them, remains genuinely open.
+Meanwhile, the platforms' owners are spending billions to ensure that
+whatever answer emerges will serve their interests.
+
+Content moderation at scale has an error problem that no policy can wish away.
+A platform handling billions of posts a day cannot review each one by hand,
+so most decisions are made by classifiers trained on examples of what counts as a violation.
+Those classifiers inherit the biases and blind spots of their training data;
+moderation in English is better resourced than moderation in Amharic or Tagalog;
+and the rules themselves are written in a small number of jurisdictions
+and applied to a world of incompatible speech laws.
+The result is both over-enforcement and under-enforcement:
+some speech that matters is missed, and some speech that is protected is removed,
+and the person whose post disappears has no court to appeal to.
+The platform cannot say what the rule is in a way that binds it,
+because the rule is whatever the platform decides it is today.
+
+That is why the most honest description of platform moderation is neither "censorship" nor "free speech".
+It is private governance: the exercise of public power by a private entity
+without the accountability that normally attaches to it.
+The chapter on regulation describes why capture is the recurring failure mode of public regulators;
+platforms are what you get when there is no regulator at all.
+
+## Obscenity and Pornography
+
+Every argument about internet regulation eventually turns into an argument about free speech and pornography.
+Every new form of media has gone through the same regulatory cycle with respect to pornography:
+initial criminalization, selective and often corrupt enforcement, and eventual legal accommodation.
+Photography, cinema, videotape, and the internet all followed this pattern
+without resolving the underlying questions:
+who is harmed by the production of pornography,
+who by its consumption,
+and whether law can address either kind of harm.
+
+Obscenity law has a long history, but what counts as obscene has never been stable.
+The Hicklin test adopted in British courts in 1868
+defined obscenity as material tending to "deprave and corrupt susceptible minds,"
+which was broad enough to criminalize medical texts and Victorian novels.
+The United States Supreme Court spent much of the twentieth century
+trying to build a workable standard,
+culminating in the Miller test in 1973,
+which requires that material be evaluated by contemporary community standards,
+appeal to prurient interest,
+and lack serious literary, artistic, political, or scientific value.
+What other countries treat as permissible differs substantially,
+and the differences track culture and political history
+rather than a principle-based theory of harm.
+
+Feminist arguments associated with scholars like Catharine MacKinnon and Andrea Dworkin
+hold that pornography is not "free speech" in any meaningful sense.
+Instead, it eroticizes subordination, normalizes coercion,
+and shapes consumers' attitudes in ways that harm women as a class.
+MacKinnon and Dworkin drafted model legislation defining pornography as a civil rights violation,
+which was adopted briefly in Minneapolis and Indianapolis before being struck down by federal courts.
+An opposing position, developed by scholars such as Gayle Rubin and Lisa Duggan,
+views this framework as paternalistic.
+They argue that it instrumentalizes feminist politics in service of conservative law enforcement,
+and that women's agency includes sexual expression and performance.
+
+The empirical research on harm from pornography consumption is genuinely difficult to interpret.
+Some surveys show correlations between heavy consumption and attitudes less favorable to women's equality,
+but correlation does not establish causation,
+and it is not possible to randomly assign pornography consumption in controlled experiments.
+Qualitative research with teenage boys suggests that
+regular consumption shapes sexual scripts and expectations in ways that survey methods may not capture,
+particularly regarding what young men understand as normal sexual behavior
+and what they expect from partners.
+
+The internet radically altered the economics of the pornography industry.
+The shift to free ad-supported streaming eliminated much of the revenue that had supported professional production,
+and the studios that had paid for sets, lighting, and professional performers
+largely collapsed or consolidated.
+What replaced them was a combination of large platform businesses
+aggregating user-generated and professionally produced content,
+and a gig-economy model in which performers manage their own distribution through platforms like OnlyFans.
+Working conditions in the surviving professional sector are not well documented,
+and attempts to organize performers have met the same resistance that gig-economy organizing faces everywhere.
+
+Revenge porn—the non-consensual distribution of intimate images—did not exist at scale
+before smartphones and social media created both the images and the distribution infrastructure.
+Documented harms include psychological injury, professional damage, and in some cases violence,
+but legal responses have varied substantially:
+Australia criminalized it federally in 2021,
+and the United Kingdom enacted specific legislation in 2015 and strengthened it in 2023,
+but the United States has some state-level laws and no federal statute.
+Call me cynical, but I believe that if elderly male congressmen were frequent targets of revenge porn,
+those laws would exist by now.
+
+The same infrastructure that enables pornography distribution
+has also given LGBTQ+ young people in rural or geographically isolated areas
+access to language, peers, and identity frameworks previously unavailable to them.
+For queer youth in communities where their identities were not acknowledged or named,
+online access substantially altered near-total social isolation.
+Regulatory proposals affecting online content,
+such as age verification requirements, platform liability rules, and filtering mandates,
+would make it harder for geographically isolated youth to learn more about who they might be.
+That is the tradeoff age verification rarely acknowledges:
+to protect children from some content,
+it proposes to take away from other children the space in which they find out who they are.
+
+## What Regulation Can and Cannot Do
+
+None of the history above means that speech is beyond regulation,
+only that regulating it well is hard.
+The chapter on regulation gives three lessons that apply directly.
+First, harm is contested: the difference between insult, incitement, and genocide is not self-evident,
+and the institutions that draw the line will be captured by whoever cares most about the outcome.
+Second, the harm from speech is usually diffuse and cumulative,
+which is the pollution model, not the rare dramatic failure;
+liability and transparency are more plausible tools than bans.
+Third, the answer is not a single law but a combination:
+platform transparency, user rights of appeal, researcher access, and competition policy
+all matter more than a headline ban that makes people feel something has been done.
+
+The line between speech and harm is never drawn once and for all.
+Every generation redraws it around whatever medium is new,
+and every generation is certain its line is the principled one.
+The question is not whether to draw a line, but who holds the pen.

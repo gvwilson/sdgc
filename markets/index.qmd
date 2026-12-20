@@ -1,0 +1,388 @@
+---
+subtitle: What are markets, and when do they fail?
+---
+# Where Markets Come From
+
+::: {.syllabus}
+
+-   Explain why "the free market" is a description of a rule-bound institution,
+    not an absence of rules.
+-   Name and give examples of four kinds of market failure.
+-   Say who bears the cost and who captures the benefit in a negative
+    externality.
+
+:::
+
+"Which product in this room is *unregulated*?"
+The answer, once you start looking, is none of them.
+Every object on the shelf exists inside a web of rules about who may sell it,
+what counts as fraud, who is liable when it fails, and how disputes get resolved.
+"The free market" is not the absence of rules;
+it is a particular set of them.
+
+The journalist Tom Wainwright made the same point from the other direction.
+In order to show how the free market really works,
+he went and studied it in its pure, unconstrained form: the cocaine cartels [@Wainwright2017].
+Even there, the rules did not disappear.
+A cartel can't use trademark law,
+but it can use violence against competitors who sell adulterated product under the same name.
+The aim—maintaining exclusivity and quality signals—is the same;
+only the mechanism differs.
+Markets do not exist without rules.
+The interesting questions are which rules exist, who wrote them, and who benefits.
+
+The cartel comparison is more than a joke.
+Legal markets solve the same problems through contract law, trademark protection,
+employment law, and litigation;
+cartels solve them through violence because those protections do not exist.
+Their labor relations are brutal not because the people are worse
+but because the legal protections that prevent brutality in legal labor markets have been removed.
+Their vertical integration is deeper because they cannot sue a supplier who fails to deliver.
+A highly concentrated firm in any industry can externalize harm
+without losing market share,
+and can use its political leverage to shift costs onto workers, communities, and governments.
+Cartels exhibit the pattern in its extreme form because they face the weakest institutional constraints,
+but the logic is not different in kind from what large platforms do.
+
+## Markets Are Made of Rules
+
+The idea that markets arise naturally and rules are later imposed on them
+gets the history backwards.
+David Graeber spent years studying debt across cultures and centuries,
+and found that the story economists tell about money—
+that barter came first,
+that money was invented to make barter easier,
+and that credit developed on top of money—
+has almost no support in the historical record.
+The fish-for-axes economy of introductory textbooks never existed.
+What appears instead are systems of mutual obligation:
+I owe you, you owe me, the village keeps track.
+Credit is older than markets and older than money,
+and money emerged not to simplify barter but to settle and record debts [@Graeber2011].
+
+What makes a market? Not just buyers and sellers.
+It takes property rules that say what can be owned and sold;
+contract law that makes promises enforceable;
+courts or arbitrators to resolve disputes;
+rules about fraud, liability, and product safety;
+weights, measures, and standards so that a ton of wheat means the same thing in two towns;
+limited liability so that investors can risk capital without risking everything;
+and a monetary system that lets strangers settle accounts.
+Every item on that list was made by someone, usually to serve someone's interest.
+These rules are not self-enforcing.
+Someone has to write them, someone has to interpret them,
+and someone has to decide what happens when they are broken.
+That is why markets and states are not opposites:
+every market depends on a state strong enough to enforce property and contract,
+and on a legal culture that treats the rules as binding on the powerful as well as the weak.
+When the rules change, the winners change.
+
+Even the creation of money turns out to be a rule-bound, and faintly ridiculous, institution.
+In the 1660s,
+London goldsmiths began issuing paper receipts for the gold and silver stored in their vaults,
+and merchants discovered it was easier to pay each other with receipts than to cart metal through the streets.
+The goldsmiths then noticed that only a fraction of depositors ever came to claim their metal,
+so they issued more receipts than they had gold,
+lending out the difference and collecting interest.
+When a modern bank makes a loan,
+it does not lend out money that was previously deposited;
+it creates the deposit at the same moment it creates the loan.
+Money that did not exist comes into existence through the act of lending,
+and when the loan is repaid,
+that money is destroyed [@McLeay2014].
+A bank, in other words, is not a warehouse that stores your money and lends it out.
+It is an institution with the legal authority to create new obligations,
+and that authority rests on a regulatory framework and a collective agreement
+that its promises are worth treating as money.
+Who gets to create money, and under what constraints,
+has always been a political question dressed up as a technical one.
+
+The 2008 financial crisis shows why this matters.
+When house prices fell, the mortgage-backed securities the banks held lost value,
+so the banks had to recognize losses and stop making new loans.
+The money supply contracted,
+which meant less money for businesses to borrow and consumers to spend,
+and the financial crisis became an economic one through the straightforward mechanism of money destruction.
+Central banks responded by creating new money to buy assets from the banks—
+quantitative easing—
+which replaced some of what the bad loans had destroyed.
+"Creating money" sounds less alarming when you understand that the central bank is filling a hole.
+
+Cryptocurrency is an explicit attempt to build a monetary system outside this arrangement,
+with the rules of creation fixed by an algorithm rather than by a central bank.
+Whatever its technical merits,
+the political question it raises is an old one:
+who gets to create money, and who bears the losses when it goes wrong.
+If the past is any guide, the answer to the second question is, "Not the bankers."
+
+The mechanism is also the origin of the bank run.
+When depositors suspect that the receipts exceed the gold,
+everyone tries to claim their metal at once,
+which confirms the suspicion and guarantees the collapse.
+In September 2007,
+people queued outside branches of Northern Rock, a British mortgage lender,
+for three days—the first run on a British bank in 150 years.
+The queues were orderly and very British,
+but the mechanism was identical to panics that had destroyed banks in Amsterdam in 1763,
+in the United States repeatedly between 1873 and 1907,
+and in Argentina in 2001.
+
+Andrew Jackson ran his 1832 presidential campaign substantially on
+whether a private institution should have the power to create the country's money.
+The panics that followed eventually produced the Federal Reserve Act of 1913,
+passed in the aftermath of the 1907 panic,
+to give the money-creation system a lender of last resort.
+
+Contemporary fintech companies are participating in this argument without acknowledging it.
+Klarna, Afterpay, and Affirm extend credit at the point of purchase.
+In doing so they are creating money,
+but without the deposit insurance, capital requirements, or regulatory oversight
+that apply to licensed banks.
+PayPal holds tens of billions of dollars in customer balances that do not carry deposit insurance,
+and Stripe extends credit to merchants.
+These companies capture the profit of money creation
+while avoiding the obligations that historically came with it—
+the same maneuver the London goldsmiths discovered in the 1660s.
+
+Other "natural" features of markets are legal grants.
+Limited liability—the rule that an investor can lose no more than they put in—
+was not a spontaneous invention of commerce.
+It was created by governments to encourage private investment in ventures too risky for one person to fund alone,
+appearing with the Dutch East India Company in 1602
+and changing who was willing to invest, in what, and on what scale.
+Copyright has the same character.
+The Statute of Anne, enacted in England in 1710,
+is generally called the first copyright law,
+but it was passed not to protect authors
+but to break the monopoly of the London Stationers' Company,
+a printers' guild,
+and to replace it with a new system of publisher monopolies operating for limited terms.
+Authors received rights in the statute only to the extent that they assigned them to publishers,
+who were the real beneficiaries [@Bracha2019].
+The framing of copyright as a natural right of creators was a later construction
+that reversed the actual history—
+and the 1998 Sonny Bono Copyright Term Extension Act was timed,
+notoriously,
+to keep the earliest Mickey Mouse films out of the public domain.
+
+Even the idea of a rational economic agent is a political argument dressed as mathematics.
+The figure travels from Hobbes's self-interested subject,
+through Herbert Spencer's "survival of the fittest,"
+to the utility-maximizing rational actor of neoclassical economics.
+Each step converted a claim about how people *ought* to behave
+into a description of how they naturally *do*,
+and the description has consequences:
+it suggests that whoever wins under current rules wins because the rules are fair.
+Karl Polanyi made the general point decades ago:
+markets are always embedded in a web of legal, social, and political rules,
+and property rights, enforceable contracts, currency, and liability all rest on the state [@Polanyi2001].
+"Deregulation" is best understood the same way.
+It is never the removal of rules;
+it is the substitution of one set of rules for another,
+and the new rules have winners and losers just as the old ones did.
+
+## The Corporation Is a Legal Grant
+
+Limited liability is not the only part of the corporation that was designed.
+Joint-stock companies with limited liability appeared in England and the Netherlands in the early 1600s.
+The Dutch East India Company, founded in 1602,
+is often called the world's first publicly traded corporation:
+it issued shares to outside investors,
+its shareholders could not lose more than they invested,
+and its shares were traded on what became the Amsterdam Stock Exchange.
+The design let wealthy merchants finance long and risky trading voyages
+without betting their entire fortunes on any single ship.
+Limited liability was a grant from the state—
+a deliberate decision to limit the consequences of a business's failure—
+not a natural feature of commerce.
+
+The modern startup's corporate form is also a product of path dependency.
+Why do so many Canadian tech startups incorporate in Delaware?
+Not because Delaware law is superior,
+but because American venture capital funds require Delaware C-corporations.
+Their legal documents were drafted for that structure,
+their lawyers know it,
+and their limited partners expect it.
+A Canadian founder who takes US venture money often has to execute a "Delaware flip":
+creating a new Delaware holding company above the existing Canadian entity,
+transferring the intellectual property,
+and making the company American on paper.
+The process is expensive and produces no operational benefit.
+It is pure path dependency imposed by the capital markets.
+
+What tech companies have innovated on is not the basic corporate form
+but the voting structure within it.
+Dual-class share structures,
+in which founders hold shares with ten or more votes each
+while public investors hold shares with one vote,
+have become standard in major tech IPOs.
+When Google went public in 2004,
+Larry Page and Sergey Brin wrote a letter to shareholders explaining
+that they intended to run the company unconventionally
+and that investors who disagreed should not buy the stock.
+The practical effect is that founders retain effective control
+regardless of how many shares they have sold:
+the company is publicly traded but not publicly governed,
+which is exactly what most founders want.
+
+The corporation is also a legal person.
+It can own property, sign contracts, sue and be sued,
+and in the United States it enjoys many of the same speech rights as individuals.
+That status was not handed down from nature either;
+it was assembled case by case,
+and it shapes who gets to speak in public debate and who does not.
+
+## Four Ways Markets Fail
+
+A market fails when an unadjusted market produces an outcome that is neither efficient nor fair.
+There are four standard mechanisms,
+each with a technology-shaped example.
+"Market failure" is not just a complaint that an outcome is unfair.
+It is the technical claim that an unregulated market will produce less total welfare
+than some other arrangement could:
+too much pollution, too few public goods, too little information, or too much concentration.
+Each mechanism below is also a reason why "the market will take care of it"
+is not an argument but a hope.
+
+The first is externalities:
+costs or benefits imposed on third parties that the price does not capture.
+Pollution is the classic negative externality;
+misinformation, polarization, and teen anxiety are its digital descendants,
+imposed at scale and priced at zero.
+A less obvious externality sits behind the automation debate.
+In a competitive market,
+an automating firm captures the full cost savings from replacing workers
+but bears only a fraction of the resulting destruction of consumer demand.
+Every firm therefore has a rational-as-in-psychopathic incentive to automate
+beyond the socially optimal level,
+because the gain from cutting labor costs outweighs the diffuse, shared consequence of eliminating consumer spending [@HemenwayFalk2026].
+Henry Ford understood the opposite logic:
+his employees needed to earn enough to buy his cars.
+The AI economy is eliminating the workers and expecting the cars to keep selling [@McGrann2026].
+The chapter on AI and Automation returns to this trap in detail.
+
+The second is public goods:
+goods that are non-excludable and non-rivalrous,
+like an informed electorate, institutional trust, or online safety.
+No one can be made to pay for them,
+and one person's use does not diminish another's,
+so markets under-produce them.
+Every firm has an incentive to free-ride on the trust that others maintain,
+and no single company has an incentive to build it alone.
+Public goods are also a reason to be skeptical of the claim that private charity can replace public provision.
+A foundation can fund one park or one vaccine,
+but it has no incentive to fund the general condition of trust that makes any of them work.
+
+The third is {{<g information-asymmetry "information asymmetry">}}.
+In George Akerlof's "market for lemons,"
+when the seller knows much more than the buyer about the quality of a used car,
+the bad cars drive out the good ones,
+because buyers can't tell the difference and won't pay for quality [@Akerlof1978].
+The same logic governs a recommendation system:
+you do not know what the recommender is doing, or why,
+and the operator does.
+When one party to a transaction can see the whole board and the other can see only their own move,
+the outcome is not a fair trade.
+
+The fourth is market power.
+{{<g network-effects "Network effects">}} and {{<g switching-costs "switching costs">}} produce concentration,
+sometimes a "natural monopoly,"
+and the ability to set terms rather than take them.
+Here the technology industry runs a remarkably effective piece of theater.
+Apple positions itself as the champion of privacy in explicit contrast to Google's surveillance-funded model,
+a rivalry performed with the moral intensity of professional wrestling.
+The industry term for such a collective fiction is {{<g kayfabe "kayfabe">}},
+and what the performance obscures is that Apple earns roughly $20 billion a year
+from a deal that makes Google the default search engine on every iPhone sold [@Barthes1972].
+The two rivals are financially interdependent,
+and each needs the other to keep playing its designated role.
+
+## The Commons and the Lock-In
+
+To the four standard failures, add a fifth idea: the commons.
+Garrett Hardin's "tragedy of the commons" described an *unmanaged* commons he never studied,
+and Elinor Ostrom spent her career documenting what he missed:
+communities that govern shared resources sustainably for centuries,
+without either private ownership or state control,
+through locally developed rules, monitoring, and graduated sanctions [@Ostrom2015].
+The historically managed commons of medieval England,
+the Alpine meadows of Switzerland,
+the forest communities of Japan,
+and the irrigation systems of Valencia and Bali all governed shared resources sustainably,
+in some cases for centuries.
+Ostrom identified eight design principles that successful self-governing commons tend to share:
+clearly defined rights to the resource;
+rules adapted to local conditions rather than imposed from outside;
+meaningful input from the people affected by the rules;
+monitoring of both the resource and the users;
+graduated sanctions;
+cheap and rapid conflict resolution;
+recognition by external authorities of the community's right to self-organize;
+and nested governance for larger systems.
+The commons did not inevitably collapse;
+the argument that it did was made by enclosure's beneficiaries and repeated long after it was refuted.
+
+Hardin's essay became one of the most cited papers in academic history.
+It appeared in economics, political science, environmental policy, and law,
+and its framework shaped fisheries policy, water rights law,
+and debates about global climate governance.
+There was just one problem: Hardin hadn't studied any actual commons.
+He had described an *unmanaged* commons with no rules, no governance, and no community.
+The real tragedy in Hardin's work was his ignorance of how the real world actually worked.
+Ostrom spent her career studying actual systems,
+and in 2009 she was awarded the Nobel Prize in Economics for showing
+that communities could govern shared resources sustainably
+without either privatizing them or handing them to the state.
+If the evidence against the rational-agent model is this extensive,
+why does the model retain such a hold on policy and institutional design?
+Part of the answer is that it is self-fulfilling in a useful way.
+If you design a system that assumes people will free-ride,
+you build in monitoring, penalties, and enforcement mechanisms.
+Those mechanisms signal distrust,
+which tends to erode the social norms that sustained voluntary cooperation.
+People who might have contributed voluntarily now respond to being treated as suspects.
+The system that assumed selfishness produces the selfishness it expected.
+Ostrom's communities worked partly because their institutions expressed trust:
+users had a voice in the rules,
+sanctions were proportionate rather than punitive,
+and the system treated people as members of a community rather than as threats to be managed.
+Technology platforms have largely chosen the other path.
+Terms of service are written for adversaries.
+Moderation systems treat all users as potential bad actors.
+Engagement optimization assumes that appetites can be exploited.
+These choices reflect a theory of human nature, and that theory has consequences—
+not just for the products built on it,
+but for the kind of behavior those products elicit and reward.
+
+Platform lock-in is the digital descendant of the same contest over who gets to set the rules.
+Apple's green-bubble effect is a case study in manufactured switching costs:
+internal documents admitted that adopting the RCS messaging standard would reduce the social cost of leaving the iPhone,
+and Apple declined to do it until the European Union's Digital Markets Act forced support in 2024.
+The {{<g sharecropping "sharecropping">}} system that spread across the post-Civil-War American South
+offers the sharpest metaphor for what that lock-in feels like.
+A farmer pledged next year's crop to cover this year's debt,
+buying supplies on credit at the landowner's store at prices the landowner set,
+so that a bad harvest—or a good one, depending on how the accounts were kept—
+left the farmer owing more at year's end than at the beginning [@Blackmon2008].
+The crop lien pledged the entire harvest to the furnishing merchant as collateral for the advance,
+so the farmer could not buy supplies from a competing merchant.
+"On credit" prices at the furnishing merchant's store were set at a markup over cash prices
+that could run from thirty to sixty percent,
+and the merchant was often the same person as the landowner.
+Historians have documented systematic underweighting of harvests and overcharging of credit accounts:
+the system was designed to perpetuate indebtedness, not resolve it.
+At its worst the arrangement became peonage—
+holding a worker in involuntary servitude through debt while using threats or violence to prevent them leaving—
+and federal peonage statutes passed after Reconstruction were used only occasionally
+against individual employers in the turpentine camps and cotton plantations of the Deep South.
+The platform equivalent runs through percentage fees, arbitrary algorithmic changes, and paid promotion.
+The audience is the crop;
+the algorithm change is the landlord raising the rent after the harvest is in.
+Lock-in is not only a consumer problem.
+When a platform is the market,
+the people who work on it—drivers, sellers, creators, developers—
+discover that the rules they rely on can change without notice.
+The next chapter describes what happens when those rules are set by a firm with monopoly power.
+
+The commons shows that markets are not the only way to govern shared resources.
+The next two chapters follow what happens when a market's rules let a handful of firms write the rules for everyone else.

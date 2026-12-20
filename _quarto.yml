@@ -2,19 +2,26 @@ metadata-files:
   - mccole/mccole.yml
 
 book:
-  title: "SDGC"
+  title: "Sex & Drugs & Guns & Code"
+  subtitle: "A few things programmers should know in order to understand big tech, social media, and AI"
   repo-url: "https://github.com/gvwilson/sdgc"
   chapters:
     - index.qmd
-    - 0-intro/index.qmd
-    - 1-power/index.qmd
-    - 2-markets/index.qmd
-    - 3-thinking/index.qmd
-    - 4-inequality/index.qmd
-    - 5-belief/index.qmd
-    - 6-regulation/index.qmd
-    - 7-change/index.qmd
-    - 8-finale/index.qmd
+    - intro/index.qmd
+    - power/index.qmd
+    - markets/index.qmd
+    - monopoly/index.qmd
+    - firms/index.qmd
+    - thinking/index.qmd
+    - inequality/index.qmd
+    - belief/index.qmd
+    - free-speech/index.qmd
+    - privacy/index.qmd
+    - future/index.qmd
+    - regulation/index.qmd
+    - ai/index.qmd
+    - change/index.qmd
+    - finale/index.qmd
   appendices:
     - license/index.qmd
     - conduct/index.qmd

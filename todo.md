@@ -6,11 +6,110 @@ Create a book of 50,000–60,000 words (target ~56,300) that introduces programm
 
 ## What's wrong with the current draft
 
-1. **Weight is lopsided.** `2-markets` is 7,578 words — over twice any other chapter — and is three chapters' worth: rules and money; monopoly, IP, standards, subsidy, bubbles and fraud; and the forms a firm can take. The introduction, `3-thinking`, `7-change` and `8-finale` are thin.
-2. **Central topics are missing or buried.** There is no chapter on free speech and content moderation (source: `free-speech-and-hate-speech.md`, 1,853 words; `pornography-debate.md`, 800). Privacy is one 1,370-word section of `5-belief` although `privacy.md` is 4,917 words. AI appears only in passing (`ai-happens.md`, 1,930 words, plus AI passages in `more-psychology.md` and `2-markets`). The future/longtermism material is 897 words in the book against 2,652 in `what-we-owe-the-future.md`.
-3. **There is no statement of the book's stance.** The six-point *Stance* and the learning outcomes exist only in `workshop/index.qmd`; the reader never sees the theses the book is arguing for.
-4. **Examples are re-told.** The Bakan/Hare checklist, Social Credit, Bertillon/legibility, the tontine, the Triangle fire, the Halifax explosion, GDPR fines, Rosa Parks, and the sodomy-law history each appear in two chapters at full length.
-5. **Chapter anatomy is inconsistent.** `1-power` has a "Try This" box but no Takeaway callout or Exercises; `8-finale` has neither; the other chapters differ in exercise count and form.
+0. **Numbering forces commitment to order.** FIXME: Remove the digit-hyphen prefixes from chapters by changing the directory name and the entry in _quarto.yml and any cross-references (which are links to ../chapter/index.qmd).
+1. **Weight is lopsided.** `2-markets` is 7,578 words — over twice any other chapter — and is three chapters' worth: rules and money; monopoly, IP, standards, subsidy, bubbles and fraud; and the forms a firm can take. The introduction, `3-thinking`, `7-change` and `8-finale` are thin. FIXME: break up 2-markets into three chapters.
+2. **Central topics are missing or buried.** There is no chapter on free speech and content moderation (source: `free-speech-and-hate-speech.md`, 1,853 words; `pornography-debate.md`, 800). Privacy is one 1,370-word section of `5-belief` although `privacy.md` is 4,917 words. AI appears only in passing (`ai-happens.md`, 1,930 words, plus AI passages in `more-psychology.md` and `2-markets`). The future/longtermism material is 897 words in the book against 2,652 in `what-we-owe-the-future.md`. FIXME: Add the missing chapters and enlarge the short ones (e.g., the chapter on AI) using material from elsewhere.
+3. **There is no statement of the book's stance.** The six-point *Stance* and the learning outcomes exist only in `workshop/index.qmd`; the reader never sees the theses the book is arguing for. FIXME: add "FIXME: explain stance" to the conculsion - I will fill that in.
+4. **Examples are re-told.** The Bakan/Hare checklist, Social Credit, Bertillon/legibility, the tontine, the Triangle fire, the Halifax explosion, GDPR fines, Rosa Parks, and the sodomy-law history each appear in two chapters at full length. FIXME: replace redundant tellings with cross-references.
+5. **Chapter anatomy is inconsistent.** `1-power` has a "Try This" box but no Takeaway callout or Exercises; `8-finale` has neither; the other chapters differ in exercise count and form. FIXME: take out "Try This", "Takeaway", and "Exercises" entirely from all chapters.
+
+IMPORTANT: do *not* read or amend the glossary or bibliography at this time - fix content, then we'll go back and update supporting material.
+
+1. **The new structure** (15 files, 13 numbered chapters) versus keeping nine chapters and folding the new topics into them. FIXME: Implement the table below.
+2. **"What We Owe the Future" as its own chapter** (2,500 words) or as two sections of Belief. FIXME: make it a chapter.
+3. **Reactionary tech politics** (Thiel/Yarvin/Gilder; Paxton/Eco on fascism) in chapter 10 or left out. FIXME: expand.
+4. **Guns and pornography cases**: FIXME: guns to chapter 11 (regulation), pornography to chapter 8 (speech).
+
+## Extra files outside this repository
+
+/Users/gvwilson/third/src/2026/03/08/cognitive-pollution.md
+/Users/gvwilson/third/src/2026/04/08/lessons-from-business.md
+/Users/gvwilson/third/src/2026/04/08/lessons-from-crisis.md
+/Users/gvwilson/third/src/2026/04/08/lessons-from-disasters.md
+/Users/gvwilson/third/src/2026/04/08/lessons-from-maid.md
+/Users/gvwilson/third/src/2026/04/13/a-bibliography.md
+/Users/gvwilson/third/src/2026/04/18/changing-minds.md
+/Users/gvwilson/third/src/2026/04/19/big-tech-cocaine-cartels.md
+/Users/gvwilson/third/src/2026/04/20/big-tech-fraud.md
+/Users/gvwilson/third/src/2026/04/21/big-tech-is-soviet.md
+/Users/gvwilson/third/src/2026/04/22/big-tech-as-church.md
+/Users/gvwilson/third/src/2026/04/23/big-tech-as-payola.md
+/Users/gvwilson/third/src/2026/04/24/big-tech-as-stasi.md
+/Users/gvwilson/third/src/2026/04/25/big-tech-as-beauty.md
+/Users/gvwilson/third/src/2026/04/25/big-tech-as-fast-food.md
+/Users/gvwilson/third/src/2026/04/25/cognitive-pollution-revisited.md
+/Users/gvwilson/third/src/2026/04/25/software-taboos.md
+/Users/gvwilson/third/src/2026/04/25/why-discrimination-persists.md
+/Users/gvwilson/third/src/2026/04/26/big-tech-enclosure-movement.md
+/Users/gvwilson/third/src/2026/04/27/big-tech-as-sharecropping.md
+/Users/gvwilson/third/src/2026/04/27/big-tech-as-standard-oil.md
+/Users/gvwilson/third/src/2026/04/28/big-tech-as-penny-press.md
+/Users/gvwilson/third/src/2026/04/28/differential-legalization.md
+/Users/gvwilson/third/src/2026/04/28/geography-of-industrial-harm.md
+/Users/gvwilson/third/src/2026/04/29/big-tech-department-store.md
+/Users/gvwilson/third/src/2026/04/29/guns-in-america.md
+/Users/gvwilson/third/src/2026/04/29/myth-of-meritocracy.md
+/Users/gvwilson/third/src/2026/04/29/pornography-debate.md
+/Users/gvwilson/third/src/2026/05/01/big-tech-as-danwei.md
+/Users/gvwilson/third/src/2026/05/01/labor-and-passion.md
+/Users/gvwilson/third/src/2026/05/01/short-history-of-fads.md
+/Users/gvwilson/third/src/2026/05/02/evolution-of-morality.md
+/Users/gvwilson/third/src/2026/05/02/intellectual-property.md
+/Users/gvwilson/third/src/2026/05/03/other-kinds-of-firms.md
+/Users/gvwilson/third/src/2026/05/04/free-speech-and-hate-speech.md
+/Users/gvwilson/third/src/2026/05/05/harmful-things.md
+/Users/gvwilson/third/src/2026/05/05/moral-panic.md
+/Users/gvwilson/third/src/2026/05/05/philanthrocapitalism.md
+/Users/gvwilson/third/src/2026/05/06/algorithmic-justice.md
+/Users/gvwilson/third/src/2026/05/06/public-subsidy-private-profit.md
+/Users/gvwilson/third/src/2026/05/06/tax-avoidance.md
+/Users/gvwilson/third/src/2026/05/07/eight-hours-and-after.md
+/Users/gvwilson/third/src/2026/05/08/lessons-from-ozone.md
+/Users/gvwilson/third/src/2026/05/08/taming-tobacco.md
+/Users/gvwilson/third/src/2026/05/08/unsafe-at-any-algorithm.md
+/Users/gvwilson/third/src/2026/05/09/big-tech-as-wrestling.md
+/Users/gvwilson/third/src/2026/05/09/cleaning-up-the-rivers.md
+/Users/gvwilson/third/src/2026/05/09/cooperatives.md
+/Users/gvwilson/third/src/2026/05/09/land-reform.md
+/Users/gvwilson/third/src/2026/05/10/big-tech-as-mlm.md
+/Users/gvwilson/third/src/2026/05/10/big-tech-scientology.md
+/Users/gvwilson/third/src/2026/05/10/big-tech-yakuza.md
+/Users/gvwilson/third/src/2026/05/11/a-note-on-llms.md
+/Users/gvwilson/third/src/2026/05/11/ransom-as-a-business-model.md
+/Users/gvwilson/third/src/2026/05/12/behavioral-economics.md
+/Users/gvwilson/third/src/2026/05/12/social-standing.md
+/Users/gvwilson/third/src/2026/05/12/workplace-politics.md
+/Users/gvwilson/third/src/2026/05/13/corporate-psychopathy.md
+/Users/gvwilson/third/src/2026/05/14/manufacturing-obedience.md
+/Users/gvwilson/third/src/2026/05/14/manufacturing-preferences.md
+/Users/gvwilson/third/src/2026/05/14/regulatory-capture.md
+/Users/gvwilson/third/src/2026/05/15/fascism.md
+/Users/gvwilson/third/src/2026/05/15/technofascism.md
+/Users/gvwilson/third/src/2026/05/17/creating-money.md
+/Users/gvwilson/third/src/2026/05/17/empathy.md
+/Users/gvwilson/third/src/2026/05/17/in-a-crisis.md
+/Users/gvwilson/third/src/2026/05/17/not-so-selfish-after-all.md
+/Users/gvwilson/third/src/2026/05/17/parkinsons-and-bullshit.md
+/Users/gvwilson/third/src/2026/05/18/constructing-race.md
+/Users/gvwilson/third/src/2026/05/18/representation.md
+/Users/gvwilson/third/src/2026/05/19/identity.md
+/Users/gvwilson/third/src/2026/05/20/glossary.md
+/Users/gvwilson/third/src/2026/05/20/standards.md
+/Users/gvwilson/third/src/2026/05/20/why-dont-you-just.md
+/Users/gvwilson/third/src/2026/05/20/womens-work.md
+/Users/gvwilson/third/src/2026/05/21/enshittification.md
+/Users/gvwilson/third/src/2026/06/08/sex-and-drugs-and-guns-and-code-restart.md
+/Users/gvwilson/third/src/2026/06/09/a-little-psychology.md
+/Users/gvwilson/third/src/2026/06/09/how-we-got-here.md
+/Users/gvwilson/third/src/2026/06/10/more-psychology.md
+/Users/gvwilson/third/src/2026/06/11/harmful-models.md
+/Users/gvwilson/third/src/2026/06/12/privacy.md
+/Users/gvwilson/third/src/2026/06/13/who-gets-what-and-why.md
+/Users/gvwilson/third/src/2026/06/14/more-analogies.md
+/Users/gvwilson/third/src/2026/06/15/what-we-owe-the-future.md
+/Users/gvwilson/third/src/2026/06/16/regulation-works.md
+/Users/gvwilson/third/src/2026/06/17/how-change.md
+/Users/gvwilson/third/src/2026/06/18/ai-happens.md
 
 ## Target structure and word budget
 
@@ -203,7 +302,7 @@ Directory order after the split: `0-intro`, `1-power`, `2-markets`, `3-monopoly`
    - Convert the source files' `[Key]` citations to Quarto `[@Key]` throughout.
 6. **Readability passes** (carried forward from the old notes where not already applied): cut dense example stacks and add a "so what" line; lead with the surprising fact; restore the narrator's voice after chapter 1; thin citation clusters; end chapters on a beat; vary sentence rhythm; add micro-exercises.
 7. **Housekeeping.** Set the full title and subtitle in `_quarto.yml` (currently "SDGC"); fix the three stale links in `slides/index.qmd`; update cross-links in `workshop/index.qmd` after the renames; keep `workshop/` and the slide decks frozen until the text settles, then regenerate them.
-8. **Word-count gate.** After each phase, run `wc -w` over the chapter files; record the total here; don't let any chapter drift more than 10% from target.
+8. **Word-count gate.** After each phase, run `wc -w` over the chapter files; record the total here; don't let any chapter drift more than 25% from target.
 
 ## Sequence
 
@@ -213,9 +312,17 @@ Directory order after the split: `0-intro`, `1-power`, `2-markets`, `3-monopoly`
 4. **Editorial pass.** Chapter anatomy, readability checklist, titles, cross-references, exercises, micro-exercises, closing beats.
 5. **Apparatus.** Glossary, bibliography, debate map, link repairs, `make check`, `make site`; a full read-through.
 
-## Decisions to confirm
+## And in addition
 
-1. **The new structure** (15 files, 13 numbered chapters) versus keeping nine chapters and folding the new topics into them. Recommended: the table above.
-2. **"What We Owe the Future" as its own chapter** (2,500 words) or as two sections of Belief. Recommended: its own chapter.
-3. **Reactionary tech politics** (Thiel/Yarvin/Gilder; Paxton/Eco on fascism) in chapter 10 or left out. Recommended: a short subsection.
-4. **Guns and pornography cases**: guns to chapter 11 (regulation), pornography to chapter 8 (speech). Recommended.
+- **Olympus / corporate psychopathy anecdotes** — `a-little-psychology` — the 2011 Olympus fraud (Michael Woodford fired after uncovering $1.7B in concealed losses), the Wirecard-style "organization with a mind of its own," and the argument that fiduciary duty legally strips a corporation of conscience all belong with the existing "institutions produce behavior" discussion (they show structures, not individuals, doing the harm).
+- **At-will employment and the "family" metaphor's perks** — `inequality` — Amazon's "Day 1 culture," Google's free meals/nap pods, and the definition of at-will employment flesh out the existing Musk/selector/family passage about what "we're a family" actually means.
+- **Isaiah Berlin's pluralism** — `inequality` — "liberty and equality, security and freedom cannot be maximized simultaneously; liberal democracy manages the permanent tension" pairs naturally with the existing Lasswell definition of politics.
+- **Colonial enclosure (Ireland, India, sub-Saharan Africa, the Americas)** — `harmful-models`, `how-we-got-here` — the claim that colonial law refused to recognize collective/customary tenure, declaring it "waste or Crown land," extends the existing Enclosure Acts discussion to its global form.
+- **Grilagem (Brazilian Amazon land fraud)** — `harmful-models` — forged records laundering indigenous/public land into private title belongs with the enclosure material.
+- **Coal patches, plantation stores, and Latin American mining camps** — `more-analogies` — the recurring "company town" organizational form (company housing, scrip, tied credit) is a direct extension of the existing Pullman passage.
+- **The China "Social Credit System"** — `inequality` — a score derived from past behavior deciding present civic participation is the endpoint of the existing legibility/credit-bureau discussion.
+- **Bertillon's anthropometry (1879)** — `privacy-power-self` — the first large-scale "body as database" belongs in the legibility section as the technical origin story of identity management.
+- **Voter suppression through identity documents** — `privacy-power-self` — poll taxes, literacy tests, photo-ID laws, the internment of Japanese-Americans, and the Voting Rights Act of 1965 belong in the legibility section as the "registration enables participation but is weaponized against it" dilemma.
+- **Aadhaar (India, 2009)** — `privacy-power-self` — a 1.3-billion-person biometric register that both reduces fraud and creates new exclusions (and cannot be "reset" if breached) is the sharpest present-day legibility case.
+- **Gates/Walton/Broad K–12 reform** — `inequality` — charter schools, standardized testing, and Common Core pushed by unelected foundations (and the 2017 Desmond-Hellmann "learning experience" letter) belong beside the existing Gates Foundation/WHO point on philanthrocapitalism.
+- **"Email, RSS, and the open hyperlink were commons"** — `harmful-models` — the framing that social platforms converted shared infrastructure into walled gardens belongs with the commons/enclosure material (it connects enclosure to the web).
