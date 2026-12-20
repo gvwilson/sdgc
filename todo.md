@@ -1,137 +1,221 @@
-# Make It More Fun to Read
+# Revision plan: a 50,000–60,000-word book
 
-Specific, concrete changes to liven the prose, grounded in a full read-through of the nine chapters.
+## Goal
 
-- **Cut the density — let examples breathe.** Several sections stack five to seven examples with no transition (in 1-power, "Legibility" runs Bertillon → fingerprints → South Africa's pass system → Aadhaar → Social Credit in a single page). Add a one-line "so what" between examples, and drop one where two make the same point.
-- **Fix the duplicated Bertillonage passage in 1-power.** The "did not die with the calipers" sentence — and the "fingerprinting replaced it … less skill to record" sentence — each appear twice in the same paragraph. It reads as a copy-paste artifact.
-- **Make every section title earn its place.** The book already has great ones ("Fraud Is a Business Model", "Poverty Is a Tax on Cognition", "The Monopolist's Playbook"); upgrade the dry ones ("Legibility and Institutional Money", "Structure and the Individual") to the same standard.
-- **Restore the narrator's voice in the middle chapters.** The intro's self-deprecating, punchy register ("petite bourgeoisie", "a freshman in a caffeine-fueled frenzy") disappears after chapter 1. Re-inject a dry aside or a joke every couple of pages.
-- **Lead paragraphs with the surprising fact, not the setup.** The strongest moments upend expectations (the yakuza ran disaster relief; "meritocracy" was coined in a 1958 satire; a corporation fit the clinical psychopathy checklist). Front-load those reversals instead of burying them after a framing sentence.
-- **Cross-reference instead of re-explaining repeated examples.** The tontine is fully told in both 2-markets and 6-regulation; Triangle Shirtwaist in 6 and 7; the Halifax explosion in 5 and 7; the GDPR "$4B in fines" in 6 and 7; the Bakan/Hare psychopathy checklist in 1 and 3; Rosa Parks's NAACP role in 7 and 8. Keep one full telling and a one-line callback elsewhere.
-- **Thin the citation clusters.** Several paragraphs cite three or four sources at once, which reads like a literature review. One citation (or a "see also") per claim keeps the momentum.
-- **End each chapter on a beat, not a list.** 1-power's closer ("The question is never whether power is present…") lands; others trail off after a catalog. Give each chapter a two-sentence closing image that echoes its opener.
-- **Sprinkle in mid-chapter micro-exercises.** The end-of-chapter exercises are concrete and fun ("Bias autopsy", "Dark-pattern hunt"). Add a one-line "try this" after the densest sections.
-- **Vary sentence rhythm.** Some passages stack many short declarative sentences; others run long. Break the long ones and occasionally land a short punch after a long build.
+Create a book of 50,000–60,000 words (target ~56,300) that introduces programmers with no background in politics, economics, or sociology to the progressive ideas in those disciplines they need in order to follow — and take part in — debates about regulating software, social media, and AI.
 
-## 2-markets/index.qmd (Where Markets Come From)
+## What's wrong with the current draft
 
-- **Hobbes's full "war of all against all" / "solitary, poor, nasty, brutish, and short"** — `a-little-psychology` — expands the existing "rational economic agent travels from Hobbes" sentence with the actual quote and its political purpose.
-- **Spencer coined "survival of the fittest" (not Darwin); Social Darwinism as cover for opposing labor rights and public health** — `a-little-psychology` — completes the rational-agent lineage already in the chapter.
-- **Herbert Simon's satisficing and bounded rationality** — `a-little-psychology` — the computational reason the rational-agent model fails (people satisfice, don't optimize) belongs in the rational-agent critique.
-- **The ultimatum game** — `a-little-psychology` — offers below ~30% are rejected half the time even with strangers; people punish unfairness at cost to themselves. This is the empirical refutation of *homo economicus* the chapter is already gesturing at.
-- **The public-goods game and altruistic punishment (Bowles & Gintis)** — `a-little-psychology` — people contribute 40–60% and pay to punish free-riders; cooperation is as real as self-interest. Same home as the ultimatum game.
-- **Ostrom's eight design principles and her 2009 Nobel** — `a-little-psychology` — the specific list (clear rights, local rules, participation, monitoring, graduated sanctions, cheap dispute resolution, external recognition, nested governance) and the prize belong in the existing "Commons and the Lock-In" section.
-- **Hardin's 1968 "Tragedy of the Commons" essay and the real commons he ignored** — `a-little-psychology` — medieval England, Alpine meadows, Japanese forests, and Valencian/Balinese irrigation systems make the existing Hardin/Ostrom contrast concrete.
-- **The fraud taxonomy (Ponzi, long firm, control fraud, accounting fraud)** — `harmful-models` — William Black's *The Best Way to Rob a Bank Is to Own One* (S&L crisis, Reagan deregulation, auditor capture) and the "what counts as fraud" question belong in the "Markets Are Made of Rules" section, which already asks "what counts as fraud."
-- **Bell/AT&T's regulatory compact and Bell Labs** — `how-we-got-here` — a regulated monopoly that produced the transistor, laser, information theory, and Unix belongs in the "market power / natural monopoly" discussion as the tradeoff of concentration.
-- **British railway mania of the 1840s** — `how-we-got-here`, `more-psychology` — 400+ projects approved in two years; the bubble and later consolidation belong in the "Greater Fool" / market-power material.
-- **"This time it's different": Japan (Dec 1989), dot-com fiber optics, the 2008 housing bubble, Galbraith on 1929** — `more-psychology` — these flesh out the existing tulip/South Sea/Newton "Greater Fool" section with the debt-based bubble and "the losses fell on homeowners, not banks."
-- **AI valuations running ahead of revenue (2023–)** — `more-psychology`, `ai-happens` — the AI bubble (39% of US growth by Q3 2025; OpenAI's ~$5B loss) closes the "Greater Fool" section with the current case.
-- **Northern Rock (2007) and the history of bank runs** — `how-we-got-here` — the first run on a British bank in 150 years (plus Amsterdam 1763, US 1873–1907, Argentina 2001) belongs in the fractional-reserve money section.
-- **Andrew Jackson (1832) and the Federal Reserve Act (1913)** — `how-we-got-here` — "who gets to create money is a political question" belongs with the existing money-creation discussion.
-- **Klarna, Afterpay, Affirm, PayPal, Stripe creating money without bank oversight** — `how-we-got-here` — fintech capturing money creation while avoiding deposit insurance/capital requirements closes the money section.
-- **TRIPS (1994) and pharmaceutical IP** — `how-we-got-here` — forcing India, Brazil, and others to adopt patent standards they had excluded belongs in the existing copyright/IP discussion.
-- **Software patents and patent-assertion entities** — `how-we-got-here` — broad, abstract patents used against small firms and open source belong with the IP history.
-- **Open source / GPL / copyleft as a partial success** — `how-we-got-here` — copyright used against itself belongs with the IP history.
-- **Edison vs. Westinghouse (AC/DC), Microsoft "embrace, extend, extinguish," Google AMP, FRAND/Qualcomm, the browser wars, and API rug-pulls** — `how-we-got-here` — standards capture as market weaponry belongs with the existing "Apple's green-bubble / RCS" standards discussion.
-- **NIH's $47B/year and insulin costing 10× in the US** — `how-we-got-here` — the drug-industry version of "public subsidy, private profit" belongs in that existing section.
-- **Fraunhofer-Gesellschaft, the European Medicines Agency, and Moderna's EU price** — `how-we-got-here` — the European counter-model to the American subsidy-to-gift arrangement belongs at the end of "Public Subsidy, Private Profit."
-- **China's Made in China 2025 / CATL** — `how-we-got-here` — the third path (state keeps its claim on results) belongs at the end of "Public Subsidy, Private Profit."
-- **The corporate-form taxonomy (sole proprietorship, partnership, LLC, public benefit corporation, cooperative, credit union)** — `control-and-alternatives` — the plain-language inventory of firm types belongs in "Other Ways to Organize a Firm," which currently lists alternatives but not the basic menu.
-- **"Nothing to Sell" (cooperatives can't sell equity; the horizon problem; indivisible reserves)** — `control-and-alternatives` — expands the existing "raising capital without equity" sentence.
-- **"Canadians in Delaware" (the Delaware flip)** — `how-we-got-here` — path-dependency of the C-corp imposed by venture capital belongs with the limited-liability/dual-class material.
-- **Dual-class shares and Google's 2004 Page/Brin letter** — `how-we-got-here` — "publicly traded but not publicly governed" belongs with the corporate-form discussion.
-- **McDonald's franchise (revenue from real estate, royalties on gross sales)** — `more-analogies` — the firm form where capital risk and decision power are separated belongs in "Other Ways to Organize a Firm."
-- **Crop lien's 30–60% markup and peonage (turpentine camps)** — `more-analogies` — the sharper mechanics of the sharecropping lock-in already described belong in the "Commons and the Lock-In" section.
-- **The putting-out system and the gig economy** — `more-analogies` — the worker owns tools, the merchant owns the customer relationship; belongs with the sharecropping/lock-in material.
-- **Investment traps (non-transferable reviews, rankings, sales history)** — `more-analogies` — the reputational lock-in that keeps sellers on a platform belongs with the existing enshittification/structural-lock-in discussion.
-- **Grab (Southeast Asia)** — `how-we-got-here` — the enshittification case study in thin-regulatory markets belongs beside Booking.com/Columbia House/JanSport.
-- **Acemoglu's automation/inequality estimate and "excessive automation" (Block/Jack Dorsey, March 2025, +25%)** — `ai-happens` — half of the rise in US inequality since 1980 attributed to automation, and layoffs that precede capability, belong with the existing "automation demand externality" paragraph.
-- **Ransomware / kidnap-and-ransom as a "market without rules"** — `ai-happens`, `more-analogies` — FARC's kidnapping economy, Lloyd's K&R policies, WannaCry, DarkSide/Colonial Pipeline, and cyber-insurance moral hazard belong beside the existing Wainwright cartel section (extortion professionalized into fee-for-service).
-- **NYT v. OpenAI / Microsoft (Dec 2023) and the AI-training IP dispute** — `ai-happens` — the current test of the copyright history the chapter already recounts belongs with the IP material.
+1. **Weight is lopsided.** `2-markets` is 7,578 words — over twice any other chapter — and is three chapters' worth: rules and money; monopoly, IP, standards, subsidy, bubbles and fraud; and the forms a firm can take. The introduction, `3-thinking`, `7-change` and `8-finale` are thin.
+2. **Central topics are missing or buried.** There is no chapter on free speech and content moderation (source: `free-speech-and-hate-speech.md`, 1,853 words; `pornography-debate.md`, 800). Privacy is one 1,370-word section of `5-belief` although `privacy.md` is 4,917 words. AI appears only in passing (`ai-happens.md`, 1,930 words, plus AI passages in `more-psychology.md` and `2-markets`). The future/longtermism material is 897 words in the book against 2,652 in `what-we-owe-the-future.md`.
+3. **There is no statement of the book's stance.** The six-point *Stance* and the learning outcomes exist only in `workshop/index.qmd`; the reader never sees the theses the book is arguing for.
+4. **Examples are re-told.** The Bakan/Hare checklist, Social Credit, Bertillon/legibility, the tontine, the Triangle fire, the Halifax explosion, GDPR fines, Rosa Parks, and the sodomy-law history each appear in two chapters at full length.
+5. **Chapter anatomy is inconsistent.** `1-power` has a "Try This" box but no Takeaway callout or Exercises; `8-finale` has neither; the other chapters differ in exercise count and form.
 
-## 3-thinking/index.qmd (How People Actually Think)
+## Target structure and word budget
 
-- **Kahneman & Tversky's 1971 disease-framing experiment** — `a-little-psychology` — the identical Program A/B vs. C/D choice (saving 200 vs. 400 deaths) is the cleanest demonstration of prospect-theory framing and belongs beside the existing loss-aversion discussion.
-- **Conspicuous leisure / overwork-as-status** — `a-little-psychology` — Veblen's "conspicuous leisure," and its modern inversion (the business traveler checking email at midnight), belongs beside the existing conspicuous-consumption passage.
-- **Hirsch's university-degree inflation (5% → 50%)** — `a-little-psychology` — positional goods that stop signaling as everyone gets them belongs with the existing positional-goods discussion.
-- **The British Household Panel Survey (Boyce 2010)** — `a-little-psychology` — once income *rank* is included, absolute income has no effect on life satisfaction; belongs with the existing Frank/Norway status material.
-- **Babiak & Hare's psychopathy rates, the dark triad, and Dutton's "favorite professions"** — `a-little-psychology` — ~1% of the population vs. 3–4× among managers; CEO/lawyer/media/salesperson/surgeon at the top; belongs with the existing Hare/Bakan and Board & Fritzon material.
-- **Impression management in large vs. small organizations** — `a-little-psychology` — Goffman's front-stage logic, and why promotions decided at a distance favor performers; belongs with the corporate-psychopathy discussion.
-- **Hannah Arendt's "banality of evil"** — `a-little-psychology` — Eichmann as bureaucrat, not monster; belongs beside the existing Milgram/Eichmann passage.
-- **Mitsubishi Motors (two-decade safety cover-up) and Volkswagen's Dieselgate (2015)** — `a-little-psychology` — 11 million cars with defeat software, written by engineers who knew what it was for; belongs in the moral-disengagement section as a concrete case.
-- **Diane Vaughan's "normalization of deviance" (Challenger)** — `more-psychology` — NASA's O-rings, near-misses treated as evidence of safety, and the shift to "proof of danger not safety"; belongs with the moral-disengagement material.
-- **"We just build hammers"** — `more-psychology` — the technologist's neutrality claim as moral disengagement; belongs in the moral-disengagement section.
-- **India's skin-lightening market** — `more-psychology` — a preference manufactured by advertising, colonial inheritance, and film imagery; belongs beside the existing Bernays/preference-construction material.
-- **The beauty industry "creates the flaw and sells the relief"** — `more-analogies` — "the customer is never meant to arrive"; South Korea's cosmetic-surgery loop and influencer/misogyny; belongs with the existing status/preference-construction material.
+Fifteen files (introduction, thirteen numbered chapters, conclusion). Target ~56,300 words; tolerance 50,000–60,000. Counts include each chapter's exercises and callouts and exclude the home page, appendices, glossary, bibliography, workshop and slides. Chapters ±10%.
 
-## 4-inequality/index.qmd (Inequality)
+| # | Chapter | Built from | Now | Target |
+|---:|---|---|---:|---:|
+| 0 | Introduction | `0-intro` | 1,384 | 1,800 |
+| 1 | Power and Institutions | `1-power` | 4,151 | 4,500 |
+| 2 | Where Markets Come From | `2-markets` §§1–4 | ≈2,100 | 4,500 |
+| 3 | Monopoly, Standards, and Public Money | `2-markets` §§5–11 | ≈4,300 | 5,500 |
+| 4 | Other Ways to Organize a Firm | `2-markets` §12 + `7-change` "Alternatives That Scaled" | ≈1,200 | 2,500 |
+| 5 | How People Actually Think | `3-thinking` | 3,858 | 4,500 |
+| 6 | Inequality | `4-inequality` | 4,485 | 4,500 |
+| 7 | Belief and Media | `5-belief` §§1–4, 7 | ≈2,100 | 3,500 |
+| 8 | Free Speech and Content Moderation | new — from `free-speech-and-hate-speech.md`, `pornography-debate.md` | — | 3,500 |
+| 9 | Privacy, Power, and the Self | `5-belief` "Privacy as Framing" + `privacy.md` | 1,370 | 4,000 |
+| 10 | What We Owe the Future | `5-belief` "The Ideology of the Future" + `what-we-owe-the-future.md` + `8-finale` "What We Can Defend" | ≈1,150 | 2,500 |
+| 11 | Regulation: Deciding What Is Harmful | `6-regulation` | 4,389 | 4,500 |
+| 12 | AI and Automation | new — from `ai-happens.md` and related posts | — | 4,500 |
+| 13 | Change: How It Actually Happens | `7-change` (minus Alternatives) | ≈3,350 | 4,000 |
+| 14 | Conclusion | `8-finale` | 2,738 | 2,000 |
+| | **Total** | | **36,877** | **56,300** |
 
-- **Anne Case & Angus Deaton's "deaths of despair"** — `ai-happens` — suicide, overdose, and alcoholic liver disease rising where manufacturing employment left, driven by loss of purpose and status; belongs in the structural-inequality material.
-- **US manufacturing 19.4M → 12.8M and steel-mill/textile towns that never recovered** — `ai-happens` — the concrete cost of displacement; belongs with the structural-inequality / cumulative-advantage material.
-- **"Being Seen" and non-promotable tasks** — `a-little-psychology`, `control-and-alternatives` — invisible labor (mentoring, smoothing conflict) done disproportionately by women and never counted in promotion criteria; belongs in the gendered-economy section.
-- **Japan's *sengyo shufu* ("full-time housewife") as an invented tradition** — `control-and-alternatives` — assembled in ~30 years of postwar industrialization; belongs in the gendered-economy section.
-- **Silvia Federici's witch trials as labor discipline** — `control-and-alternatives` — the enclosure of women's domestic labor, "compensation called love"; belongs in the gendered-economy section.
-- **India's ASHA health workers** — `control-and-alternatives` — ~1 million women classified as "volunteers" on "incentive payments" rather than employees; belongs in the gendered-economy / informal-labor material.
-- **Iceland's first female president (1980)** — `control-and-alternatives` — the organizing before the 1975 strike built the infrastructure for the election; belongs with the existing Iceland 1975 passage.
-- **Taste-based vs. statistical discrimination and implicit bias (IAT)** — `more-psychology` — the mechanisms behind the existing audit-study results belong in the discrimination material.
-- **The puzzle interview (Microsoft, 1990s) and "culture fit"** — `more-psychology` — credentialing that selects for preparation and reproduction rather than measured performance; belongs in the meritocracy material.
-- **IIT/IIM coaching and caste/wealth in Indian admissions** — `more-psychology` — formally neutral exams dominated by a coaching industry; belongs in the meritocracy material.
-- **The legal profession's exclusion of women (UK 1919; US 1872 "divinely ordained")** — `more-psychology` — belongs with the existing Flexner/AMA "discrimination built into professional structures" material.
-- **Rosalind Franklin and the undercounting of women's scientific work** — `more-psychology` — belongs with the discrimination-persists material.
-- **Mary Beard's history of women's exclusion from public speech** — `more-psychology` — from Telemachus telling Penelope to go inside, to culture-fit hiring; belongs in the discrimination material.
-- **Omi & Winant's racial formation of the Irish and Italians** — `inequality` — groups that "became white" through politics; belongs with the existing pencil-test/Hispanic-category material.
+Directory order after the split: `0-intro`, `1-power`, `2-markets`, `3-monopoly`, `4-firms`, `5-thinking`, `6-inequality`, `7-belief`, `8-free-speech`, `9-privacy`, `10-future`, `11-regulation`, `12-ai`, `13-change`, `14-finale`. Rename with `git mv`, then update `_quarto.yml` and every cross-link.
 
-## 5-belief/index.qmd (Belief)
+## Chapter briefs
 
-- **Men outnumber women ~3:1 in speaking roles in family films** — `more-psychology` — the statistical version of the existing Nichelle Nichols/Rooney Rule representation argument.
-- **The legitimate case for obligations to the future** — `what-we-owe-the-future` — MacAskill's longtermism, Rawls's veil of ignorance across generations, and Burke's "partnership between the dead, the living, and the unborn" belong opposite the existing TESCREAL critique to make the section fair.
-- **Oposa v. Factoran (1993) and Wales/Hungary's future commissioners** — `what-we-owe-the-future` — the actual legal workarounds for representing future people; belongs with the future-ideology material.
-- **The discount-rate and "700 million in present need" cynicism argument** — `what-we-owe-the-future` — why stated preference for the future diverges from behavior; belongs with the future-ideology material.
-- **The Welsh 1987 tree-planting and the windchimes / "don't foreclose options" close** — `what-we-owe-the-future` — the personal, defensible version of the obligation; belongs at the end of the future-ideology section as the "what we can defend" resolution.
-- **NDAs (Weinstein, Epstein) as instruments of harm** — `privacy-power-self` — financial privacy used to suppress testimony that would have enabled legal action; belongs in the "Privacy as Framing / privacy protects power" material.
-- **State secrecy (Abu Ghraib memos, the Khashoggi murder)** — `privacy-power-self` — classification used to protect power; belongs with the privacy-protects-power material.
-- **The Panama/Pandora Papers figures (Marcos, Mobutu, Pinochet)** — `privacy-power-self` — concrete named cases of offshore secrecy; belongs with the existing Zucman/Switzerland financial-secrecy material.
-- **Hurricane Katrina's false "elite panic" reports** — `change-happens` — the invented roving gangs/mass rape/snipers, and the real consequences (delayed evacuations, the Crescent City Connection bridge turned back at gunpoint); belongs in the existing "Fragmentation and Panic" section.
-- **The communitarian critique of privacy (British India)** — `privacy-power-self` — "accountability to higher norms" used to justify colonial intrusion into Hindu families; belongs with the privacy-is-contested material.
-- **Indigenous collective privacy and colonial extraction of sacred knowledge** — `privacy-power-self` — ceremonies documented and sacred objects removed in the name of "freedom of information"; belongs with the privacy material.
+### 0. Introduction — 1,384 → 1,800 (`0-intro/index.qmd`)
 
-## 6-regulation/index.qmd (Regulation)
+- **Keep** the two opening deaths (asbestos, MAID), the blackboard story, Andreessen/Marinetti, cognitive pollution, "why I'm writing", "look how far we've come".
+- **Add** one line explaining the title; a short section "What this book argues" condensing the six-point *Stance* in `workshop/index.qmd` into 5–6 bullets; a "How to read this book" map naming the question each chapter answers, with a fast path to chapters 11–13. State the reader promise: no prior politics or economics; every idea comes with a story; the goal is to follow and enter the arguments.
+- **Cut** trim the impostor-syndrome paragraph.
+- **Source** `sex-and-drugs-and-guns-and-code-restart.md` (the fuller V2 opening).
 
-- **The 1964 Surgeon General's report and the 40-year tobacco timeline** — `regulation-that-worked` — the 14-year gap from Doll & Hill and the 34-year rearguard action; belongs with the existing tobacco history.
-- **The WHO Framework Convention on Tobacco Control** — `regulation-that-worked` — the international legal instrument that gave national health ministries cover; belongs with the tobacco material.
-- **Victoria, Australia (1970) as the first seatbelt-law jurisdiction; US 1968; airbags 1998** — `regulation-that-worked` — the slow, contested product-safety timeline; belongs with the existing seatbelt/Nader material.
-- **The 1993 Senate hearings (*Mortal Kombat*, *Night Trap*) and the creation of the ESRB** — `regulation-that-worked` — the concrete origin of the video-game panic; belongs in the moral-panics section.
-- **Dave Grossman's military-training argument** — `regulation-that-worked` — the one internally coherent version of the violent-games hypothesis (and why it still failed); belongs in the moral-panics section.
-- **Brown v. Entertainment Merchants Association (2011)** — `regulation-that-worked` — the Supreme Court settling the legal question; belongs in the moral-panics section.
-- **Rose Schneiderman's Triangle-fire speech ("this was not a tragedy but a crime")** — `control-and-alternatives` — reframing grief into legislative pressure; belongs with the existing Triangle Shirtwaist passage.
-- **The 1970s consumer-welfare weakening of antitrust** — `how-we-got-here` — why acquiring nascent competitors stopped counting as anticompetitive; belongs in the "Settlement Versus Solution" material.
-- **AI companies placing former employees in regulatory positions and submitting EU AI Act exemptions; OpenAI's 2024 safety-team resignations** — `ai-happens` — the modern capture playbook; belongs in the "Capture" material.
-- **The EU AI Act, GDPR's "$4B in fines and global compliance," and "regulation destroys innovation, wrong every time"** — `ai-happens` — the positive counter-examples and the closing "acceptance" argument; belongs in "The Bridge" section.
+### 1. Power and Institutions — 4,151 → 4,500 (`1-power/index.qmd`)
 
-## 7-change/index.qmd (Change)
+- **Keep** all six sections; they carry the book's core vocabulary (three faces of power, institutions as rules, design as governance, platforms as quasi-governments, legibility, concentrated interests).
+- **Add** 3–4 paragraphs from `big-tech-is-soviet.md` (Scott's *Seeing Like a State*; Walmart's and Amazon's internal planning) at the end of "Making People Legible". Add a second "Try This" box after "Concentrated Interests"; add the missing Takeaway callout and 6–8 Exercises from the workshop's lesson 1.
+- **Cut / cross-reference** the Social Credit callout duplicates `4-inequality` — keep the full one in chapter 6 (Inequality), leave one sentence here. The Bakan/Hare psychopathy passage duplicates `3-thinking` — keep the full telling in chapter 5, leave one line here. Fix any remaining repeated identity sentences (the old Bertillon duplication is already fixed — do not redo it).
+- **Sources** `workplace-politics.md`, `big-tech-as-danwei.md`, `identity.md`, `big-tech-yakuza.md`, `big-tech-as-church.md`, `big-tech-is-soviet.md`.
 
-- **Concrete democratic reforms that worked** — `change-happens` — ranked-choice voting (Ireland/Australia/NZ), independent redistricting (AZ/CA/MI), NYC public matching funds, and Iceland's constitutional reform; belong in the existing "How Change Happens" / "Reform Menu" material.
-- **The campaign case studies** — `change-happens` — Indian independence, Polish Solidarity, the anti-apartheid divestment campaign, and the British suffragettes (window-smashing, arson, hunger strikes); belong with the existing civil-rights/abolitionist examples.
-- **Economic disruption as the mechanism (Montgomery bus boycott revenue; South African divestment raising borrowing costs)** — `change-happens` — the cost-benefit shift that drives policy change; belongs in "How Change Happens."
-- **The ozone story in full** — `change-happens` — the 1974 Molina/Rowland CFC paper, Du Pont's 1975 "only if consensus" promise, the 1985 British Antarctic Survey finding, NASA's archived-but-flagged satellite data, and the Multilateral Fund's $4B (China/India) plus the Kigali Amendment (0.4°C); belongs with the existing Montreal Protocol mention.
-- **South Korea's 1950 and Taiwan's 1949–53 land reforms** — `change-happens` — the same template as the existing Japan case; belongs beside it.
-- **"Exporting Coup" (Bolivia 1952, Guatemala 1954, Chile 1973)** — `change-happens` — when land reform failed because the carrying government fell; belongs with the land-reform material.
-- **"Same Word, Different Meaning" (Stalin's collectivization famine; Mao's Great Leap Forward, 30–45 million dead)** — `change-happens` — the contrast between owner-farmer reform and state expropriation; belongs with the land-reform material.
-- **Robert Owen (1817), the 1886 Haymarket bombing and May Day, the Second International (1889), and ILO Convention No. 1 (1919)** — `control-and-alternatives` — the missing international timeline of the eight-hour day; belongs in "Worker Power."
-- **The "New Zealand is Different" route (1894 arbitration, 1891 eight-hour day, 1898 old-age pensions)** — `control-and-alternatives` — the non-adversarial path; belongs beside the existing Harvester/Australia point.
-- **Union avoidance as a formal discipline (high compensation, labor-relations consulting)** — `control-and-alternatives` — the mechanics of why tech workers don't organize; belongs in "Worker Power."
-- **E. P. Thompson's factory-as-autonomy-loss and the Grab/Gojek Jakarta strikes** — `more-analogies` — the shift from worker autonomy to supervised pace, and the strike as the resistance form available to locked-in drivers; belong in "Worker Power."
-- **The UK Supreme Court's 2021 Uber decision** — `more-analogies` — the first major judicial rejection of "voluntary contractor" framing; belongs in "Worker Power."
-- **Vienna's Gemeindebau in detail (Red Vienna 1919–34, 60,000 apartments, Karl-Marx-Hof, luxury tax, ~60% of residents subsidized)** — `control-and-alternatives` — the full "alternative structure" case; belongs with the existing one-line Gemeindebau mention.
-- **Anthropic's finding that junior engineers understand less when using AI agents** — `ai-happens` — deskilling as a technologist-side harm; belongs in "The Technologist's Role."
-- **"AI won't replace you; someone using AI will"** — `ai-happens` — the passion principle applied to survival; belongs in "The Technologist's Role."
+### 2. Where Markets Come From — ≈2,100 → 4,500 (`2-markets/index.qmd`)
 
-## Notes on placement ambiguity
+- **Move in** the first four sections of `2-markets`: Markets Are Made of Rules; The Corporation Is a Legal Grant; Four Ways Markets Fail; The Commons and the Lock-In.
+- **Add (~2,300 words):**
+  - Money: two paragraphs on bank-created money, the 2008 contraction, quantitative easing, and one on cryptocurrency, from `creating-money.md`; the "a bank is not a warehouse" framing.
+  - The firm: a paragraph on joint-stock companies (the Dutch East India Company, 1602) and limited liability as a state grant; keep the Delaware flip and dual-class shares.
+  - Market failure: keep the automation demand externality here in one paragraph, with a pointer to chapter 12 for the full treatment; add Polanyi's embeddedness (the workshop cites `Polanyi2001`; the chapter does not) and a "deregulation is re-regulation" paragraph.
+  - Commons: expand Ostrom's eight principles with the real commons (medieval England, Alpine meadows, Japanese forests, Valencia and Bali); keep sharecropping and the green-bubble lock-in.
+- **Move out** IP, standards, subsidy, enshittification, bubbles, fraud, the monopolist's playbook → chapter 3; "Other Ways to Organize a Firm" → chapter 4.
+- **Sources** `creating-money.md`, `big-tech-as-sharecropping.md`, `big-tech-enclosure-movement.md`, `a-little-psychology.md` (the commons and the ultimatum-game sections).
 
-A few List A items have no single obvious home and are flagged rather than forced:
+### 3. Monopoly, Standards, and Public Money — ≈4,300 → 5,500 (`3-monopoly/index.qmd`)
 
-- **The "Big Tech is like Scientology" material (auditing/preclear folders, Fair Game, Uber's COIN team, the 1993 tax-exempt fight, the "Bridge to Total Freedom" lock-in)** — `more-analogies` — the data-collection half fits `5-belief` (privacy), while the progressive lock-in half fits `2-markets` (enshittification/structural lock-in). It has no single natural home in the current seven-chapter structure.
-- **The "Big Tech is like professional wrestling" extras (heel rotation, Zuckerberg's testimony as performance, the EU's €4.34B fine ≈ two weeks' profit)** — `harmful-models` — the kayfabe/Apple–Google core is already in `2-markets`; the "hearings as theater" extension could go to `5-belief` (framing) or `6-regulation` (capture).
-- **The "Big Tech is like a drug cartel" labor-relations point (cartel brutality as the *absence* of labor protections)** — `harmful-models` — the market half is in `2-markets`; the "protections are society's immune reaction" half could go to `6-regulation`.
-- **The LLM "doesn't reason" claim [@Torres2024]** — `ai-happens` — this is a technical claim about the technology rather than a social/structural point; none of the seven List B chapters currently has a natural home for it, though `2-markets` (IP) and `6-regulation` (AI harms) are the nearest.
+- **Move in** the remaining `2-markets` sections: The Monopolist's Playbook; Intellectual Property as Invention; Setting the Standard; Public Subsidy, Private Profit; Enshittification; Bubbles and Greater Fools; Fraud Is a Business Model.
+- **Add:**
+  - `big-tech-department-store.md`: Sears' Kenmore/Craftsman, Amazon Basics and seller data, the front-running comparison, the House Judiciary testimony discrepancy — one paragraph in "The Monopolist's Playbook" or "Fraud".
+  - `enshittification.md`: the Grab case (Southeast Asia), investor dynamics, and a one-line pointer to the DMA/UPI paragraph in chapter 11.
+  - `more-psychology.md`: the Japan 1989 callout and Galbraith's "capacity of human beings to ignore evidence" line in "Bubbles and Greater Fools"; keep "this time it's different".
+  - Split "Public Subsidy, Private Profit" with a short subsection heading for tax avoidance (the material is already there).
+- **Cut** thin citation clusters; keep one full telling of the tontine here (chapter 11 gets a one-line callback).
+- **Sources** `big-tech-as-standard-oil.md`, `intellectual-property.md`, `standards.md`, `public-subsidy-private-profit.md`, `tax-avoidance.md`, `big-tech-as-wrestling.md`, `short-history-of-fads.md`, `big-tech-fraud.md`, `ransom-as-a-business-model.md`, `big-tech-department-store.md`, `enshittification.md`.
+
+### 4. Other Ways to Organize a Firm — ≈1,200 → 2,500 (`4-firms/index.qmd`)
+
+- **Move in** `2-markets` "Other Ways to Organize a Firm" and `7-change` "Alternatives That Scaled".
+- **Keep** the firm menu (sole proprietorship, partnership, LLC, public benefit corporation, cooperative, credit union), Mondragón, Raiffeisen, Vienna's Gemeindebau, Amul, Desjardins; waqf, keiretsu, Mittelstand, Hindu Undivided Family; the Delaware flip and dual-class shares; "nothing to sell", the horizon problem, indivisible reserves; McDonald's franchise and the platform parallel; the "usual excuse".
+- **Add** the detail from `cooperatives.md` and `other-kinds-of-firms.md`: Mondragón's 80,000 workers and 2008; Eroski and Laboral Kutxa; Raiffeisen's scale; the Karl-Marx-Hof; Amul's 3.6 million farmer-members; Desjardins' ~8 million members and CAD 400 billion; consumer co-ops (Migros and Coop); Shopify's dual-class shares.
+- **Cross-reference** worker codetermination stays in chapter 13's "Worker Power" (where it is a labor achievement) and gets one sentence here.
+- **Sources** `other-kinds-of-firms.md`, `cooperatives.md`, `more-analogies.md` (McDonald's), `big-tech-as-fast-food.md`.
+
+### 5. How People Actually Think — 3,858 → 4,500 (`5-thinking/index.qmd`)
+
+- **Keep** all sections; this is the psychology toolkit.
+- **Add:**
+  - Arendt's "banality of evil" beside Milgram (Eichmann as bureaucrat, not monster).
+  - Vaughan's "normalization of deviance" as a callout in "Moral Disengagement" (Challenger O-rings; near-misses read as proof of safety; the shift to "proof of danger").
+  - Mitsubishi's two-decade safety cover-up and Volkswagen Dieselgate (11 million cars; the engineers knew what the defeat software was for) beside "we just build hammers".
+  - `more-psychology.md`: the "customer is never meant to arrive" line on preference construction.
+- **Cut** the Bakan/Hare checklist stays full here; chapter 1 becomes a pointer. If long, turn the "successful psychopathy" details into a callout.
+- **Sources** `harmful-things.md`, `more-psychology.md`, `manufacturing-obedience.md`, `corporate-psychopathy.md`.
+
+### 6. Inequality — 4,485 → 4,500 (`6-inequality/index.qmd`)
+
+- **Keep** Weber's three dimensions; cumulative advantage; audit studies; racial categories; credit bureaus; "just"; meritocracy; professional exclusion; philanthrocapitalism; the gendered economy.
+- **Add** (from `constructing-race.md`, `womens-work.md`): 2–3 paragraphs on caste (the colonial census hardening jati, Ambedkar, the Mandal Commission) and Wilkerson's caste parallel.
+- **Cut** trim "Professional Exclusion" (760 words); keep one Aadhaar telling (full in chapter 1, pointer here); keep the Social Credit callout here and point to it from chapter 1.
+- **Sources** `myth-of-meritocracy.md`, `why-discrimination-persists.md`, `womens-work.md`, `who-gets-what-and-why.md`, `constructing-race.md`, `why-dont-you-just.md`.
+
+### 7. Belief and Media — ≈2,100 → 3,500 (`7-belief/index.qmd`)
+
+- **Keep** From Gatekeepers to Platforms; Paid Placement; Framing and Agenda; Manufacturing Consent; Fragmentation and Panic.
+- **Move out** "The Ideology of the Future" → chapter 10; "Privacy as Framing" → chapter 9.
+- **Add:**
+  - The five filters of the propaganda model in full (ownership, advertising, sourcing, flak, ideology) and the platform-era filters (engagement, algorithmic amplification, influencer economies) — the section is currently 173 words.
+  - `representation.md`: cultivation theory (Gerbner), the 3:1 speaking-roles statistic, the Rooney Rule, the self-perpetuating loop.
+  - `changing-minds.md`: the backfire-effect caveat.
+  - A short paragraph on hearings as theatre (the heel rotation; Zuckerberg's testimony) from `big-tech-as-wrestling.md`.
+- **Sources** `big-tech-as-penny-press.md`, `representation.md`, `changing-minds.md`, `big-tech-as-wrestling.md`.
+
+### 8. Free Speech and Content Moderation — 0 → 3,500 (`8-free-speech/index.qmd`, new)
+
+- **Spine** `free-speech-and-hate-speech.md` (1,853 words): Mill's harm principle and why it is hard to apply; diffuse harms of speech (the blood libel; Radio Milles Collines in Rwanda; Nazi propaganda and Streicher); the postwar European settlement versus the US tradition (Espionage and Sedition Acts, Debs, *Brandenburg v. Ohio*); Popper's paradox of tolerance; the counter-case that hate-speech law is turned on the vulnerable (India's Section 124A, Turkey's "insulting Turkishness", breach-of-peace laws against civil-rights marchers); the Danish cartoons and *Charlie Hebdo*; *Whatcott* in Canada; platform moderation as private governance (Myanmar and Facebook; Trump's ban; no framework fits).
+- **Add** `pornography-debate.md` (800 words): obscenity law (Hicklin, Miller), the feminist debates (MacKinnon and Dworkin versus Rubin and Duggan), revenge porn, online access for LGBTQ+ youth, and why age verification is blunt.
+- **Keep it even-handed**: the source states both sides of each argument; preserve that. Do not add material not drawn from the corpus without flagging it.
+- **Placement** after Belief, before Privacy.
+
+### 9. Privacy, Power, and the Self — 1,370 → 4,000 (`9-privacy/index.qmd`, new)
+
+- **Grow** from `privacy.md` (4,917 words) plus the existing "Privacy as Framing" (1,370).
+- **Sections:**
+  1. What privacy is not (Igo; the household as the old unit; Ottoman *harim*; *uchi/soto*; Indigenous collective privacy; Jenkins).
+  2. The psychology of private space (Goffman's front and back stage; Snowden's chilling effect; the Stasi — 90,000 officers and 180,000 informants for 16 million people; child stars; charivari, struggle sessions, doxxing).
+  3. The freedom to become (Mary Gray's rural queer youth; pseudonymity and George Eliot; samizdat; Hijra; Simone Browne; "nothing to hide").
+  4. The moral arguments (Warren and Brandeis 1890; the feminist critique, marital rape; the communitarian critique and British India; poor and immigrant families).
+  5. Privacy protects power (Swiss banking secrecy; Zucman's $7.6 trillion; the Panama and Pandora Papers — Marcos, Mobutu, Pinochet; NDAs — Weinstein, Epstein; the tobacco documents; Abu Ghraib memos and Khashoggi; state secrecy and forced transparency).
+  6. The surveillance economy ("Paying for the Privilege"; consent as a legal argument; platform data used by states).
+  7. Transparency and its limits (India's RTI Act; South Africa's TRC; the right to be forgotten).
+- **Cross-reference** the Bertillon/pass/Aadhaar history is chapter 1's; don't repeat it. Close on "privacy for persons, transparency for institutions".
+- **Cut from the source** what duplicates chapters 1, 5 and 7 (the identity-and-legibility section, the Myanmar paragraph, overlapping surveillance-economy paragraphs).
+
+### 10. What We Owe the Future — ≈1,150 → 2,500 (`10-future/index.qmd`, new)
+
+- **Grow** from `what-we-owe-the-future.md` (2,652 words) plus "The Ideology of the Future" (897) and "What We Can Defend" (251).
+- **Sections:** the case for (utilitarian, rights, Rawls, Burke; the Welsh planting of 700,000 trees in 1987); the non-identity problem (Parfit); the legal gap (*Oposa v. Factoran*, 1993; Welsh and Hungarian commissioners; entrenchment); the case against and the cynicism problem (discount rates; 700 million in present need); longtermism and the future used against the present (MacAskill; Torres and Gebru's TESCREAL; Musk, OpenAI, Andreessen; Berlin's monism); the material basis of democratic accountability (Piketty; Amodei's warning); what we can defend (the windchimes; "don't foreclose options"; trusteeship).
+- **Optional subsection**: reactionary tech politics from `technofascism.md` (Thiel and Yarvin, Gilder, neoreaction) with `fascism.md`'s Paxton/Eco criteria as the caution against loose use of the word — in the corpus, absent from the book; decide.
+- **Move out of `8-finale`** "What We Can Defend" here; the conclusion keeps a one-line callback.
+
+### 11. Regulation: Deciding What Is Harmful — 4,389 → 4,500 (`11-regulation/index.qmd`)
+
+- **Keep** Harm Is Contested; Two Models of Harm; The Uncertainty Playbook; When Regulation Works; The Ozone Hole That Closed; Settlement Versus Solution; Moral Panics and Wrong Diagnoses; The Bridge; Exercises.
+- **Add:**
+  - Expand "Harm Is Contested" (223 words) with `differential-legalization.md` (Prohibition; Anslinger's racial-anxiety campaign; Portugal 2001; crack versus OxyContin) and a condensed `guns-in-america.md` (the NRA's 1977 turn; *Heller* and *Bruen*; the Mulford Act; Dunblane, Port Arthur, Christchurch; why the US equilibrium persists).
+  - A capture section from `regulatory-capture.md` (708 words): Stigler 1971; Deepwater Horizon and the Minerals Management Service; the revolving door; Greenspan's "flaw"; cognitive capture; the AI companies' EU AI Act submissions and OpenAI's 2024 safety resignations; and cases where capture was resisted.
+  - `geography-of-industrial-harm.md` (689 words): Bhopal, the Basel Convention, e-waste — pollution havens — as a short section or three paragraphs.
+- **Cut** trim duplicates that move to chapter 14 (sodomy-law history) and chapter 3 (the tontine becomes a callback).
+- **Sources** `differential-legalization.md`, `guns-in-america.md`, `regulatory-capture.md`, `geography-of-industrial-harm.md`, `regulation-works.md`, `moral-panic.md`.
+
+### 12. AI and Automation — 0 → 4,500 (`12-ai/index.qmd`, new)
+
+- **Purpose**: the applied AI chapter the goal calls for; it uses the tools of every earlier chapter.
+- **Sections** (from `ai-happens.md`, 1,930 words, plus additions):
+  1. What AI is, and what automation does (LLMs trained on text produced without consent; plausible output; no reasoning [@Torres2024]; *New York Times* v. OpenAI and Microsoft, December 2023; US manufacturing 19.4M jobs in 1979 → 12.8M by 2023; Acemoglu on half the rise in US inequality since 1980).
+  2. The demand problem (the "AI layoff trap", Hemenway Falk and Tsoukalas; Henry Ford; "excessive automation"; Block's March 2025 layoffs and the 25% stock rise).
+  3. In the long run (Case and Deaton's deaths of despair; towns that never recovered; Anthropic's internal finding on junior engineers and AI agents).
+  4. The business model and the IP problem (cheap API access; OpenAI's ~$5B loss in 2024; the enshittification parallel; training data; who can afford a decade of litigation).
+  5. The standard playbook (former employees in regulatory positions; EU AI Act exemption proposals from Anthropic, Google and OpenAI; OpenAI's safety-team resignations; "edge cases"; "AI won't replace you; someone using AI will").
+  6. What collective action has achieved (WGA 2023; SAG-AFTRA; GDPR's ~$4B in fines and worldwide compliance; the EU AI Act; Canada, Brazil, South Korea, the UK).
+- **Cross-reference** the AI bubble and ransomware stay in chapter 3; automated moderation points to chapter 8.
+- **Add** from `more-psychology.md` the AI bubble paragraphs if chapter 3 gets too full.
+
+### 13. Change: How It Actually Happens — ≈3,350 → 4,000 (`13-change/index.qmd`)
+
+- **Keep** How Change Happens; Worker Power; The Technologist's Role; The Reform Menu; Five Tools; Exercises.
+- **Move out** "Alternatives That Scaled" → chapter 4; leave a two-line cross-reference.
+- **Add** from `how-change.md` (3,965 words) and `8-finale`:
+  - The campaign case studies: Indian independence, Polish Solidarity, the anti-apartheid divestment campaign, the British suffragettes.
+  - Economic disruption as the mechanism: the Montgomery bus boycott's revenue and South African borrowing costs — full telling here; the conclusion gets the callback.
+  - `land-reform.md`: Bolivia 1952, Guatemala 1954, Chile 1973 ("exporting the coup").
+  - `labor-and-passion.md` and `more-analogies.md`: Grab and Gojek driver strikes; the UK Supreme Court's 2021 Uber decision; union-avoidance consulting.
+- **Sources** `how-change.md`, `land-reform.md`, `labor-and-passion.md`, `eight-hours-and-after.md`, `more-analogies.md`.
+
+### 14. Conclusion — 2,738 → 2,000 (`14-finale/index.qmd`)
+
+- **Keep** the Rosa Parks opening; the Chenoweth study of 323 campaigns and the 3.5% figure; Five Tools; Where Do We Start?; the closing note.
+- **Move out** "What We Can Defend" (windchimes) → chapter 10.
+- **Add** from `empathy.md` (1,396 words): Samuel Moyn's "last utopia" (the UDHR as a sideshow; Amnesty International; the Helsinki Accords; human rights as the modest utopia that survived), Allport's contact conditions; from `evolution-of-morality.md`: the MAID case (the Netherlands, 2002; Canada, 2015–16) and the full sodomy-law history (chapter 11 gets the pointer).
+- **Cut** all duplication with chapter 13 (economic disruption, the five tools are summarised, not re-argued). End on "start where you are, use what you have, help who you can."
+
+## Cross-cutting passes
+
+1. **One home per example.** Keep the full telling once and a one-line callback elsewhere:
+   - Bakan/Hare psychopathy checklist — chapter 5 (pointer in 1).
+   - Social Credit System — chapter 6 (pointer in 1).
+   - Legibility, Bertillon, the pass system, Aadhaar — chapter 1 (pointers in 9 and 11).
+   - The tontine — chapter 3 (pointer in 11).
+   - The Triangle Shirtwaist fire — chapter 13 (pointer in 11).
+   - The Halifax explosion — chapter 7 (pointer in 13).
+   - GDPR's $4B in fines — chapter 11 (pointer in 12).
+   - Rosa Parks and the NAACP — chapter 14 (pointer in 13).
+   - Sodomy-law history — chapter 14 (pointer in 11).
+   - Ostrom and the commons — chapter 2 (pointers in 1 and 5).
+2. **Uniform chapter anatomy.** Every chapter, including chapter 1 and the conclusion: a question subtitle; a syllabus box with 2–4 learning objectives; an opening question or story; a Takeaway callout; 5–7 Exercises; 1–3 one-line "Try This" micro-exercises in dense sections; a closing two-sentence beat echoing the opener.
+3. **The stance, in the open.** After the introduction's "What this book argues", each chapter's final paragraph names the live debate it equips the reader for (e.g. chapter 3: breakups and interoperability; chapter 11: the EU AI Act and the DMA; chapter 12: AI and jobs; chapter 8: age verification and moderation).
+4. **A debate map appendix.** Add a short back-matter page mapping 8–10 current debates (EU AI Act; DMA and interoperability; GDPR and biometrics; age verification; end-to-end encryption; open-weight models; AI and jobs; algorithmic hiring; online safety; AI training data and copyright) to the chapters that give the reader the tools for each.
+5. **Reference apparatus.**
+   - Glossary: `glossary/index.qmd` has 56 entries; the source glossary has 168. Add the entries the revised chapters actually use (e.g. harm principle, obscenity law, Miller test, longtermism, backfire effect, caste) and remove unused ones.
+   - Bibliography: `references.bib` has 136 entries; the source bibliography has 238. Add every citation introduced by the new chapters (e.g. Polanyi, Parfit, MacAskill, Moyn, Allport); run `make check-bib`, `check-links`, `check-glossary`, `check-formatting`, `check-typos`.
+   - Convert the source files' `[Key]` citations to Quarto `[@Key]` throughout.
+6. **Readability passes** (carried forward from the old notes where not already applied): cut dense example stacks and add a "so what" line; lead with the surprising fact; restore the narrator's voice after chapter 1; thin citation clusters; end chapters on a beat; vary sentence rhythm; add micro-exercises.
+7. **Housekeeping.** Set the full title and subtitle in `_quarto.yml` (currently "SDGC"); fix the three stale links in `slides/index.qmd`; update cross-links in `workshop/index.qmd` after the renames; keep `workshop/` and the slide decks frozen until the text settles, then regenerate them.
+8. **Word-count gate.** After each phase, run `wc -w` over the chapter files; record the total here; don't let any chapter drift more than 10% from target.
+
+## Sequence
+
+1. **Split and renumber.** Split `2-markets` into 2-markets, 3-monopoly, 4-firms; move "Alternatives That Scaled"; rename directories; update `_quarto.yml`; no new prose. Check total ≈36,900.
+2. **New chapters.** Draft 8-free-speech, 9-privacy, 10-future, 12-ai from the source posts; trim to target. Check total ≈48,000.
+3. **Expand and trim the rest.** Add the carried-forward items to chapters 0–7 and 11, 13, 14; bring each to its target and cut the duplicates. Check total ≈56,300.
+4. **Editorial pass.** Chapter anatomy, readability checklist, titles, cross-references, exercises, micro-exercises, closing beats.
+5. **Apparatus.** Glossary, bibliography, debate map, link repairs, `make check`, `make site`; a full read-through.
+
+## Decisions to confirm
+
+1. **The new structure** (15 files, 13 numbered chapters) versus keeping nine chapters and folding the new topics into them. Recommended: the table above.
+2. **"What We Owe the Future" as its own chapter** (2,500 words) or as two sections of Belief. Recommended: its own chapter.
+3. **Reactionary tech politics** (Thiel/Yarvin/Gilder; Paxton/Eco on fascism) in chapter 10 or left out. Recommended: a short subsection.
+4. **Guns and pornography cases**: guns to chapter 11 (regulation), pornography to chapter 8 (speech). Recommended.
